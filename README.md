@@ -7,6 +7,20 @@ Pist, erken aşama teknoloji ve AI girişimlerinin ne kadar paraya ne zamana kad
 
 ---
 
+## 👥 Ekip
+
+Fountain Hackathon 2026'da (28–29 Kasım, Tech Istanbul) üç kişilik ekip olarak geliştirildi:
+
+| Kişi | Rol | Sorumluluk |
+|---|---|---|
+| **Abdullah Kirik** ([@kirikabdullah](https://github.com/kirikabdullah)) | Ürün ve Açık Veri | Ürün kapsamı, pazar ve kullanıcı araştırması, startup anketi, kurumsal müşteri (açık veri) tarafı, `docs/` |
+| **Abdüssamed Kundakcı** | Yapay Zekâ Servisi | `backend/ai_service.py` AI pipeline'ı, demo banka ekstresi, doğrulanmış hibe/destek veri seti (`grants.json`) |
+| **Hasan Talha Gözel** ([@HTalha007](https://github.com/HTalha007)) | Core Backend ve Frontend | Deterministik finans motoru (`engine.py`), FastAPI API'si, React/TypeScript arayüzü |
+
+> Repo: [HTalha007/Pist](https://github.com/HTalha007/Pist) (ana depo)
+
+---
+
 ## 🌟 Öne Çıkan Özellikler (Trueform Rol Bazlı Sidebar Çalışma Alanı)
 
 1. **Kokpit — Teşhis ve Kasa Röntgeni (`Startup olarak`):**
